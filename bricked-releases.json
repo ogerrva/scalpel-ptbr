@@ -1,0 +1,4 @@
+{
+  "brickedReleases": ["1.0.2-rc4", "1.0.2-rc5"],
+  "brickedMessage": "Auto-update is broken in this build and cannot repair itself. Run the latest installer from GitHub once to fix it - your settings, filters and profiles are kept."
+}

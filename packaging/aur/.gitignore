@@ -1,0 +1,23 @@
+# makepkg work directories and VCS source caches
+src/
+pkg/
+scalpel/
+
+# makepkg package/source outputs
+*.pkg.tar*
+*.src.tar*
+
+# downloaded release/source assets during manual tests
+*.AppImage
+*.asar
+*.zip
+*.tar.gz
+*.tar.xz
+*.tar.zst
+*.png
+LICENSE
+*-LICENSE
+
+# logs / partial downloads
+*.log
+*.part

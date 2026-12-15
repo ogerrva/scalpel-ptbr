@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "outDir": "dist",
+    "types": [],
+    "paths": {
+      "@shared/*": ["../shared/*"],
+      "@main/*": ["../main/*"],
+      "@renderer/*": ["../renderer/src/*"],
+      "@scalpel/stream-contract": ["../../packages/stream-contract/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*", "../../shared/**/*", "../../renderer/src/**/*"],
+  "exclude": ["**/*.test.ts", "**/*.test.tsx", "**/*.stories.tsx"]
+}

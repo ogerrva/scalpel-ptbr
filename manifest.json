@@ -1,0 +1,41 @@
+{
+  "ninjaLeagues": {
+    "poe1": {
+      "Covens": "covens",
+      "Hardcore Covens": "covenshc",
+      "Standard": "standard",
+      "Hardcore": "hardcore"
+    },
+    "poe2": {
+      "Conquerors of Wraeclast": "conquerorsofwraeclast",
+      "HC Conquerors of Wraeclast": "conquerorsofwraeclasthc",
+      "Standard": "standard",
+      "Hardcore": "hardcore"
+    }
+  },
+  "poe2NinjaCategories": {
+    "Currency": "currency",
+    "Ritual": "omens",
+    "Fragments": "fragments",
+    "Abyss": "abyssal-bones",
+    "UncutGems": "uncut-gems",
+    "LineageSupportGems": "lineage-support-gems",
+    "Essences": "essences",
+    "SoulCores": "soul-cores",
+    "Ultimatum": "soul-cores",
+    "Idols": "idols",
+    "Runes": "runes",
+    "Verisium": "verisium",
+    "Expedition": "expedition",
+    "Delirium": "liquid-emotions",
+    "Breach": "breach-catalyst",
+    "UniqueWeapons": "unique-weapons",
+    "UniqueArmours": "unique-armours",
+    "UniqueAccessories": "unique-accessories",
+    "UniqueFlasks": "unique-flasks",
+    "UniqueCharms": "unique-charms",
+    "UniqueJewels": "unique-jewels",
+    "UniqueMaps": "unique-maps",
+    "UniqueSanctumRelics": "unique-relics"
+  }
+}
